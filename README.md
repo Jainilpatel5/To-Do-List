@@ -1,0 +1,2 @@
+# To-Do List
+To-Do List Application developed using Java and Android Studio is designed to help users efficiently manage their daily tasks on a mobile device. Java powers the core functionality of the app, enabling features such as adding, editing, and deleting tasks, while Android Studio provides the tools to design an intuitive and user-friendly interface. Together, these technologies create a simple, organized, and responsive application that supports better productivity and time management.
